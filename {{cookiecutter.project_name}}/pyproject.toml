@@ -10,6 +10,11 @@ dependencies = [
     "dynaconf >=3.2",
     "ipykernel >=6.29",
     "pyarrow >=23.0",
+{% if cookiecutter.altinn %}    "ssb-parquedit (>=0.1.1,<2.0.0)",
+    "ssb-altinn-form-tools (>=1.0.0,<2.0.0)",
+    "ssb-dash-framework (>=1.0.1,<2.0.0)",
+{% else %}
+{% endif %}
 ]
 
 [dependency-groups]
